@@ -11,4 +11,6 @@ This report was made using `xdebug`:
 
 - You can make a report summaary with the file using callgrid_annotate command: `callgrind_annotate cachegrind.out.135777`
 
+- How to visualize the file: Install `kcachegrind` and click in file.
+
 Drive Link: <I will put the file link>
