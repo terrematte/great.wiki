@@ -1,8 +1,8 @@
 # 📚 Wiki Navigation
 
 - [The GREAT API](The-GREAT-API)
-    - [🍄 generate.php usage](The-GREAT-API#-generatephp-usage)
-    - [🍎 export_formula.php usage](The-GREAT-API#-export_formulaphp-usage)
+    - [🍄 generate.php](The-GREAT-API#-generatephp-usage)
+    - [🍎 export_formula.php](The-GREAT-API#-export_formulaphp-usage)
     - [✅ Tips](The-GREAT-API#-tips)
     - [✅ Expected Workflow](The-GREAT-API#-expected-workflow)
 
