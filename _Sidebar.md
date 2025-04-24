@@ -4,7 +4,7 @@
     - [🍄 generate.php](The-GREAT-API#-1-generatephp)
     - [🍎 export_formula.php](The-GREAT-API#-2-exportingexport_formulaphp)
     - [✅ Tips](The-GREAT-API#-tips)
-    - [🧪 Expected Workflow](The-GREAT-API#-expected-workflow)
+    - [🧪 Expected Usage](The-GREAT-API#-expected-usage)
 
 - [How to interact with the GREAT API](How-to-interact-with-the-GREAT-API)
     - [⚙️ default_request.sh](How-to-interact-with-the-GREAT-API#️-default_requestsh)
