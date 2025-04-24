@@ -2,7 +2,7 @@
 
 - [The GREAT API](The-GREAT-API)
     - [🍄 generate.php](The-GREAT-API#-1-generatephp)
-    - [🍎 export_formula.php](The-GREAT-API#-export_formulaphp-usage)
+    - [🍎 export_formula.php](The-GREAT-API#-2-exportingexport_formulaphp)
     - [✅ Tips](The-GREAT-API#-tips)
     - [🧪 Expected Workflow](The-GREAT-API#-expected-workflow)
 
