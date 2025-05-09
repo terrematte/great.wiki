@@ -91,7 +91,7 @@ Generates logic exercises based on your parameters.
 
 ## 🔹 2. `/exporting/export_formula.php`
 
-Converts exercises from `/generate.php` into `.tex` or `.utf8` formats.  
+Converts exercises from `/generate.php` into `.tex`, `.utf8` or `.tsv` formats.  
 PDF output is available (via base64, for .tex conversion) but will be refactored in future updates.  
 **Note:** To enable this feature, include two additional parameters in the request: `"convert_to"` and `"parameters"`.  
 Refer to the **"INSERT NAME HERE"** section in the wiki for usage examples.
